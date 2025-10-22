@@ -38,3 +38,11 @@ Finally restart your system again.
 Before you start to use Glow, it is advisable to check whether all necessary settings and components have been installed correctly.
 Within /private/var you should see a folder with the name “ammonia”.
 If that is not present, try to redo all steps indicated above.
+
+# Installing your first theme
+
+Now you've got everything setup, you need to download a theme! There's a few in the Discord to choose from, pick one you like and download it. 
+
+Head to /Library/GlowThemes/ and extract the theme there into it's own folder. That's it!
+
+Now go to GlowTool and select the theme, it'll restart your session and close all your currently open applications in order to load the theme.
