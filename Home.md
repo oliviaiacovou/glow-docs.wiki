@@ -15,3 +15,6 @@ Glow makes macOS flexible again by injecting your predefined and preferred eleme
 **Glow requires SIP to be disabled**. This can introduce safety risks, please be aware of this before installing. SIP being disabled will also disable Apple Pay (you can still use it but you will need to verify it on another device like an iPhone) and iOS apps downloaded from the App Store will no longer run. Disabling SIP is reversible.
 
 There are pre-made themes you can use with minimal setup, the most popular being Snow Leopard by Davi. It is possible to create your own themes, but it is not a simple or quick process. This wiki is designed to make it as easy as possible and collect all of the information we can into one place, as there is very little documentation available currently.
+
+# Next
+If you're ready to install Glow and get themes running, move onto [Installation](https://github.com/oliviaiacovou/glow-docs/wiki/Installation).
