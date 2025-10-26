@@ -40,3 +40,6 @@ Manual installation:
 3. In that same folder, duplicate `libGlowHooks.dylib.blacklist`
 4. Rename that new file to `libClassicNSToolbar.dylib.blacklist`
 5. Done.
+
+## [reFinder](https://github.com/MTACS/ReFinder) by MTAC
+<img width=100% alt="image" src="https://github.com/user-attachments/assets/33125251-5118-4096-95c2-91cc5b5fbec2" />
