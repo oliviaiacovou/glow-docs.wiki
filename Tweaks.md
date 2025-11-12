@@ -39,5 +39,5 @@ After:
 ## [AeroFinder Liquid Glass](https://github.com/rennnss/AeroFinder) by ren
 <img width=100% alt="image" src="https://github.com/user-attachments/assets/c03a527c-8e9a-4c78-943c-aa4ba2c0cfb2" />
 
-## [Zephr](https://github.com/MTACS/Zephyr) by MTAC
+## [Zephyr](https://github.com/MTACS/Zephyr) by MTAC
 <img width=100% alt="image" src="https://github.com/user-attachments/assets/c55d99ad-6ab7-40c9-ac36-9fe91e3b637f" />
