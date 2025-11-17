@@ -21,10 +21,17 @@ Select (from the menu bar) Utilities > Terminal and enter the command: `csrutil 
 Restart your computer for the changes to take effect and to exit macOS Recovery System.
 
 
+# Add NVRAM option (for Apple Silicon machines only)
+
+If using an Intel machine, you can skip this step.
+
+Open Terminal and type `sudo nvram boot-args=-arm64e_preview_abi` then press enter. Changes will not take effect until after a reboot
+
 # Installing Ammonia
 
 Because Glow actually tweaks the system, you need to install a so-called tweak manager to enable this. In this case you have to install Ammonia first using the dedicated installer, which you can download [here](https://github.com/CoreBedtime/ammonia/releases).
 
+Simply open the pkg and install.
 
 # Installing Glow
 
