@@ -43,5 +43,8 @@ After:
 <img width=100% alt="image" src="https://github.com/user-attachments/assets/c55d99ad-6ab7-40c9-ac36-9fe91e3b637f" />
 
 ## [Vapour](https://github.com/bomberfish/Vapour) by bomberfish
+<img width=100% alt="image" src="https://github.com/user-attachments/assets/353ed571-e6b3-48a7-9494-ebfcc796f5d4" />
+
 
 ## [BrokenGlass](https://github.com/CoreBedtime/BrokenGlass/) by Bedtime
+Removes Liquid Glass from Tahoe
