@@ -41,3 +41,7 @@ After:
 
 ## [Zephyr](https://github.com/MTACS/Zephyr) by MTAC
 <img width=100% alt="image" src="https://github.com/user-attachments/assets/c55d99ad-6ab7-40c9-ac36-9fe91e3b637f" />
+
+## [Vapour](https://github.com/bomberfish/Vapour) by bomberfish
+
+## [BrokenGlass](https://github.com/CoreBedtime/BrokenGlass/) by Bedtime
