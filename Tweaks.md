@@ -49,3 +49,13 @@ After:
 
 ## [BrokenGlass](https://github.com/CoreBedtime/BrokenGlass/) by Bedtime
 Removes Liquid Glass from Tahoe
+
+## [TwitterLegacyPatcher](https://github.com/nyathea/TwitterLegacyPatcher-MacOS) by Thea
+Fixes the Twitter app to make it functional again
+
+## CatalinaUI by schm1dt
+<img width=100% alt="image" src="https://github.com/user-attachments/assets/f37eae6a-d75c-4f4a-a08b-55cc87ca1552" />
+
+[Download](https://github.com/oliviaiacovou/glow-docs/blob/main/CatalinaUI.pkg)
+
+"Gives you the Catalina system appearance loaded straight from the original 10.15 appearance cars, alongside the ClassicNSToolbar stuff, built into a single tweak (if you replace CatalinaAqua.car or CatalinaDarkAqua.car in the included copy of SystemAppearance.bundle next to the dylib, you can also swap to any other car-based theme, e.g. the old macOSMavericksTheme which works fine suprisingly, less borked than trying to extract the raw assets out into Glow)"
